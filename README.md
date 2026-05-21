@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hola, soy Federico Márquez 👋
+**Desarrollador Backend · Estudiante de Ing. de Sistemas · UPB Medellín**
 
-<!--
-**FEDERICOMAR79/FEDERICOMAR79** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+Estudiante de 8vo semestre con experiencia práctica construyendo soluciones backend reales para empresas. He desarrollado APIs con Django REST, sistemas de gestión web y apps móviles conectadas a servicios propios. Me apasiona resolver problemas concretos con código limpio y eficiente.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Stack técnico
+`Python` `Django` `Django REST` `Java` `Android Studio` `JavaScript` `React` `SQL` `C#` `VBA`
+
+---
+
+### 🚀 Proyectos destacados
+
+**Sistema de gestión — Acueducto**
+App web en Django que digitalizó el registro de consumos, eliminando errores manuales y centralizando el historial de pérdidas en una sola plataforma.
+`Python` · `Django` · `SQL`
+
+**App de lectura de contadores — Colcerámica Corona**
+App móvil + API REST propia para lectura de contadores en tiempo real, reemplazando un flujo manual de Excel que dependía de una sola persona.
+`Android Studio` · `Django REST` · `Java`
+
+---
+
+### 📬 Contacto
+📧 federmarquezcalle@gmail.com
